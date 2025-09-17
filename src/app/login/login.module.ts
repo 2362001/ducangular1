@@ -3,9 +3,10 @@ import { CommonModule } from '@angular/common';
 import { LoginComponent } from './login.component';
 import { LoginRoutingModule } from './login-routing.module';
 import { ForgotPassComponent } from './forgot-pass/forgot-pass.component';
+import { SharedModule } from '../common/common.module';
 
 @NgModule({
   declarations: [LoginComponent, ForgotPassComponent],
-  imports: [CommonModule, LoginRoutingModule],
+  imports: [LoginRoutingModule, SharedModule],
 })
 export class LoginModule {}
