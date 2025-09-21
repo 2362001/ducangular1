@@ -12,9 +12,13 @@ import { NzLayoutModule } from 'ng-zorro-antd/layout';
 import { NzNotificationModule } from 'ng-zorro-antd/notification';
 import { NzTreeSelectModule } from 'ng-zorro-antd/tree-select';
 import { NzAlertModule } from 'ng-zorro-antd/alert';
+import { LoadingComponent } from './components/loading/loading.component';
+import { OtherComponent } from './components/other/other.component';
+import { NzSpinModule } from 'ng-zorro-antd/spin';
+import { NzMenuModule } from 'ng-zorro-antd/menu';
 @NgModule({
-  declarations: [],
-  imports: [CommonModule],
+  declarations: [LoadingComponent, OtherComponent],
+  imports: [CommonModule, NzSpinModule, NzIconModule],
   exports: [
     CommonModule,
     RouterModule,
@@ -29,6 +33,9 @@ import { NzAlertModule } from 'ng-zorro-antd/alert';
     NzNotificationModule,
     ReactiveFormsModule,
     NzAlertModule,
+    LoadingComponent,
+    NzSpinModule,
+    NzMenuModule,
   ],
 })
 export class SharedModule {}

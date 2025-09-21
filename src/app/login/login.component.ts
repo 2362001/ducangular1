@@ -46,7 +46,7 @@ export class LoginComponent implements OnInit {
         remember: valueForm.remember,
       })
     );
-    // this.router.navigate(['/']);
+    this.router.navigate(['/']);
     this.notification.success('Success', 'Đăng nhập thành công!', {
       nzDuration: 3000,
     });

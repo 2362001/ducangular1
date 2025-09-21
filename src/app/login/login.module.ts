@@ -3,7 +3,7 @@ import { CommonModule } from '@angular/common';
 import { LoginComponent } from './login.component';
 import { LoginRoutingModule } from './login-routing.module';
 import { ForgotPassComponent } from './forgot-pass/forgot-pass.component';
-import { SharedModule } from '../common/common.module';
+import { SharedModule } from '../common/shared.module';
 
 @NgModule({
   declarations: [LoginComponent, ForgotPassComponent],
